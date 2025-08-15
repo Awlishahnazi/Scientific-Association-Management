@@ -1,0 +1,33 @@
+
+body {
+    font-family: sans-serif;
+}
+#events-list .card,
+#news-list .card,
+#articles-list .card,
+#comments-list .card {
+    margin-bottom: 1rem;
+    transition: transform 0.2s;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+#events-list .card:hover,
+#news-list .card:hover,
+#articles-list .card:hover,
+#comments-list .card:hover {
+    transform: scale(1.02);
+}
+.btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+.navbar-brand {
+    font-weight: bold;
+    color: #007bff;
+}
+#loading {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
